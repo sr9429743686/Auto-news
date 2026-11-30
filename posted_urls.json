@@ -64,7 +64,10 @@
     "https://www.livemint.com/market/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water-11795995161689.html",
     "https://www.zeebiz.com/branded/report-ceo-conclave-india-at-itme-2026-406162",
     "https://www.cnbctv18.com/market/iex-share-price-board-approves-proposal-to-explore-setting-up-mineral-exchange-through-subsidiary-20044382.htm",
-    "https://www.business-standard.com/markets/news/siemens-energy-surges-8-up-5th-straight-day-brokerages-remain-upbeat-126113000437_1.html"
+    "https://www.business-standard.com/markets/news/siemens-energy-surges-8-up-5th-straight-day-brokerages-remain-upbeat-126113000437_1.html",
+    "https://www.livemint.com/market/raw-sugar-consolidates-last-weeks-strong-gains-cocoa-plunges-11796069383524.html",
+    "https://www.zeebiz.com/market-news/news-the-rise-and-fall-of-silver-is-a-recovery-on-the-horizon-as-ai-reshapes-how-markets-read-signals-406211",
+    "https://www.business-standard.com/markets/ipo/integris-medtech-pricesipo-at-450-473-share-mafatlal-sees-5-3-premium-126113001493_1.html"
   ],
   "posted_titles": [
     "31.5% surge in Nvidia share adds $34 billion to Jensen Huang's wealth in a day; what's his net worth now?",
@@ -196,7 +199,13 @@
     "IEX board approves proposal to explore setting up Mineral Exchange through subsidiary",
     "Indian Energy Exchange Mineral Exchange Proposal Approved By Board",
     "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
-    "Siemens Energy India Share Price Surges 8% Following Strong Q4 Results"
+    "Siemens Energy India Share Price Surges 8% Following Strong Q4 Results",
+    "Raw sugar consolidates last weeks strong gains, cocoa plunges",
+    "Raw sugar futures cocoa prices slip as commodity markets cool down",
+    "From Record Highs to a Historic Crash: Is silver caught in the AI turmoil?",
+    "Silver price crash 2026 wipes out historic peaks amid market turmoil",
+    "Integris Medtech pricesIPO at ₹450-473/share; Mafatlal sees 5.3% premium",
+    "Integris Medtech IPO Price Band Fixed at ₹450-473 Along With Encube"
   ],
   "daily_counts": {
     "2026-11-24": 17,
@@ -205,6 +214,7 @@
     "2026-11-27": 6,
     "2026-11-28": 9,
     "2026-11-29": 6,
-    "2026-11-30": 6
+    "2026-11-30": 6,
+    "2026-12-01": 3
   }
 }
