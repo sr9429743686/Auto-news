@@ -67,7 +67,10 @@
     "https://www.business-standard.com/markets/news/siemens-energy-surges-8-up-5th-straight-day-brokerages-remain-upbeat-126113000437_1.html",
     "https://www.livemint.com/market/raw-sugar-consolidates-last-weeks-strong-gains-cocoa-plunges-11796069383524.html",
     "https://www.zeebiz.com/market-news/news-the-rise-and-fall-of-silver-is-a-recovery-on-the-horizon-as-ai-reshapes-how-markets-read-signals-406211",
-    "https://www.business-standard.com/markets/ipo/integris-medtech-pricesipo-at-450-473-share-mafatlal-sees-5-3-premium-126113001493_1.html"
+    "https://www.business-standard.com/markets/ipo/integris-medtech-pricesipo-at-450-473-share-mafatlal-sees-5-3-premium-126113001493_1.html",
+    "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+    "https://www.zeebiz.com/economy-infra/news-long-term-investment-push-budget-2027-may-extend-tax-exemption-for-sovereign-wealth-funds-pension-funds-till-2047-406282",
+    "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms"
   ],
   "posted_titles": [
     "31.5% surge in Nvidia share adds $34 billion to Jensen Huang's wealth in a day; what's his net worth now?",
@@ -205,7 +208,13 @@
     "From Record Highs to a Historic Crash: Is silver caught in the AI turmoil?",
     "Silver price crash 2026 wipes out historic peaks amid market turmoil",
     "Integris Medtech pricesIPO at ₹450-473/share; Mafatlal sees 5.3% premium",
-    "Integris Medtech IPO Price Band Fixed at ₹450-473 Along With Encube"
+    "Integris Medtech IPO Price Band Fixed at ₹450-473 Along With Encube",
+    "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+    "Nvidia stock price jump on NASDAQ as Jensen Huang returns to role",
+    "Long-term Investment Push: Budget 2027 may extend tax exemption for sovereign wealth funds, pension funds till 2047",
+    "Budget Tax Exemption Extension to 2047 for Global Sovereign Wealth and Pension Funds",
+    "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+    "Singapore Airlines Air India stake set with fresh injection of funds"
   ],
   "daily_counts": {
     "2026-11-24": 17,
@@ -215,6 +224,6 @@
     "2026-11-28": 9,
     "2026-11-29": 6,
     "2026-11-30": 6,
-    "2026-12-01": 3
+    "2026-12-01": 6
   }
 }
